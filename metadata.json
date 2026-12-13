@@ -1,0 +1,6 @@
+{
+  "name": "Noema",
+  "description": "Art direction, identity, and interactive web. AI is our instrument — the intent is ours.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
